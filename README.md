@@ -70,6 +70,7 @@ This plugin provides a **dynamic course landing page system**, **student reviews
 
 ## 📬 Contact
 
-📧 Email: **mr.hooshangi.official@gmail.com**  
-🌐 Website: [www.mohsenhooshangi.ir](https://www.mohsenhooshangi.ir)  
-🖥️ GitHub: [github.com/MohsenHooshangi](https://github.com/MohsenHooshangi)
+- 📧 Email: **mr.hooshangi.official@gmail.com**  
+- 🌐 Website: [www.mohsenhooshangi.ir](https://www.mohsenhooshangi.ir)  
+- 🖥️ GitHub: [github.com/MohsenHooshangi](https://github.com/MohsenHooshangi)
+- 🖥️ Linkedin: [linkedin.com/in/mohsen-houshangi](https://linkedin.com/in/mohsen-houshangi)
